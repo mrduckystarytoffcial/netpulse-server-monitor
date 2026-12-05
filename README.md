@@ -64,8 +64,3 @@ DISCORD_WEBHOOK_URL = "[https://discord.com/api/webhooks/your-webhook-url](https
 
 **Rana Abdullah Javaid** — Full-Stack Web Developer, Cloud Infrastructure Engineer & Bot Developer.
 
-```
-
-Once you commit that to your repository, don't forget to **pin `netpulse-server-monitor`** on your GitHub profile (`[github.com/mrduckystarytoffcial](https://github.com/mrduckystarytoffcial)`) so it appears right at the top when anyone visits your page.
-
-```
